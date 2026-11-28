@@ -3,33 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home Ledger — Household Budget</title>
+<meta name="description" content="Home Ledger: a household budget kept at home — plan, track spending, pay bills, grow savings goals and see the year at a glance.">
+<meta name="theme-color" content="#173b35">
+<title>Home Ledger</title>
 <link rel="stylesheet" href="style.css">
-<script src="data.js"></script>
-<script src="views.js"></script>
-<script src="main.js" defer></script>
+<script type="module" src="js/app.js"></script>
 </head>
 <body>
-<header class="topbar">
-  <div class="brand"><a href="#/">Home Ledger</a><span class="tagline">Household budget, kept at home</span></div>
-  <nav aria-label="Sections">
-    <a href="#/">Dashboard</a>
-    <a href="#/plan">Budget plan</a>
-    <a href="#/expenses">Expenses</a>
-    <a href="#/bills">Bills</a>
-    <a href="#/analysis">Analysis</a>
-  </nav>
-  <label class="currency">Currency
-    <select id="currency" aria-label="Display currency">
-      <option value="USD">USD $</option>
-      <option value="EUR">EUR €</option>
-      <option value="CNY">CNY ¥</option>
-    </select>
-  </label>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="Home Ledger — overview">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#f4efe4"/><path d="M7 15l9-7 9 7v10H7z" fill="#173b35"/><path d="M11 18h10M11 21.5h10" stroke="#e0a422" stroke-width="2"/></svg>
+      <span><b>Home Ledger</b><small>The Rowan Household</small></span>
+    </a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#/" data-r="">Overview</a>
+      <a href="#/budget" data-r="budget">Budget</a>
+      <a href="#/transactions" data-r="transactions">Transactions</a>
+      <a href="#/bills" data-r="bills">Bills</a>
+      <a href="#/goals" data-r="goals">Goals</a>
+      <a href="#/accounts" data-r="accounts">Accounts</a>
+      <a href="#/reports" data-r="reports">Reports</a>
+      <a href="#/insights" data-r="insights">Insights</a>
+    </nav>
+    <label class="cur"><span>Currency</span>
+      <select id="currency" aria-label="Display currency">
+        <option value="USD">USD $</option>
+        <option value="EUR">EUR €</option>
+        <option value="CNY">CNY ¥</option>
+      </select>
+    </label>
+  </div>
 </header>
-<main id="app"></main>
-<footer>
-  <p>Home Ledger — a demo household budget site. Demo data for November 2026, as of Nov 28, 2026. Currency rates are fixed reference rates: $1 = €0.92 = ¥7.10. Your changes are saved in this browser only. <a href="#" id="reset-demo">Reset demo data</a></p>
+<main id="app" class="wrap"><p class="loading">Opening the ledger…</p></main>
+<footer class="foot wrap">
+  <p>Home Ledger keeps a demo household's money in this browser only — nothing is sent anywhere. Figures run Dec 2025 – Nov 2026, as of 28 Nov 2026. Currencies use fixed reference rates: $1 = €0.92 = ¥7.10. <a href="#" id="reset">Reset demo data</a></p>
 </footer>
 </body>
 </html>
