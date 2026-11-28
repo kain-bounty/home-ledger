@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Ledger — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+<script src="data.js"></script>
+<script src="views.js"></script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><a href="#/">Home Ledger</a><span class="tagline">Household budget, kept at home</span></div>
+  <nav aria-label="Sections">
+    <a href="#/">Dashboard</a>
+    <a href="#/plan">Budget plan</a>
+    <a href="#/expenses">Expenses</a>
+    <a href="#/bills">Bills</a>
+    <a href="#/analysis">Analysis</a>
+  </nav>
+  <label class="currency">Currency
+    <select id="currency" aria-label="Display currency">
+      <option value="USD">USD $</option>
+      <option value="EUR">EUR €</option>
+      <option value="CNY">CNY ¥</option>
+    </select>
+  </label>
+</header>
+<main id="app"></main>
+<footer>
+  <p>Home Ledger — a demo household budget site. Demo data for November 2026, as of Nov 28, 2026. Currency rates are fixed reference rates: $1 = €0.92 = ¥7.10. Your changes are saved in this browser only. <a href="#" id="reset-demo">Reset demo data</a></p>
+</footer>
+</body>
+</html>
